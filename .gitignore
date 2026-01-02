@@ -1,0 +1,20 @@
+# --- 언리얼 엔진 임시 파일 (모든 하위 폴더 포함) ---
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# --- 플러그인(RiderLink 등) 내부의 임시 파일 차단 ---
+**/Binaries/
+**/Intermediate/
+
+# --- IDE 및 기타 설정 ---
+.idea/
+.vs/
+.vscode/
+*.sln
+*.vsconfig
+*.obj
+*.pdb
+*.pch
